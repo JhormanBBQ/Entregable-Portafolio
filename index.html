@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portafolio Jhorman</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Sección Inicio -->
+  <section id="inicio" class="inicio">
+    <h1 class="nombre">Jhorman González</h1>
+    <div class="contenedor-inicio">
+      <!-- Columna izquierda -->
+      <div class="slogan">
+        <h2>Desarrollador en Formación</h2>
+        <p class="sobre-mi">
+          Soy un apasionado por la programación y disfruto crear soluciones que aporten valor 
+          a las personas y organizaciones. En mis ratos libres me gusta desarrollar proyectos 
+          personales, jugar fútbol y disfrutar de los videojuegos en línea. Actualmente me 
+          encuentro en formación como ingeniero de sistemas y cada día busco aprender algo nuevo 
+          en el mundo de la tecnología.
+        </p>
+      </div>
+      <!-- Columna derecha -->
+      <div class="foto">
+        <img src="Imagenes/Foto1.png" alt="Foto de Jhorman">
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE PROYECTOS -->
+  <section id="proyectos" class="proyectos">
+    <h2>Mis Proyectos</h2>
+    <div class="carousel">
+      <div class="carousel-inner" id="carousel">
+        <div class="carousel-item active">
+          <div class="proyecto">Próximamente...</div>
+        </div>
+        <div class="carousel-item">
+          <div class="proyecto">Próximamente...</div>
+        </div>
+        <div class="carousel-item">
+          <div class="proyecto">Próximamente...</div>
+        </div>
+      </div>
+      <button class="prev" id="prev" aria-label="Anterior">&#10094;</button>
+      <button class="next" id="next" aria-label="Siguiente">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE CONTACTO -->
+  <section id="contacto" class="contact-section">
+    <!-- Texto de la izquierda -->
+    <div class="contact-text">
+      <h2>Contáctame</h2>
+      <p>¿Tienes una idea o proyecto? ¡Hablemos!</p>
+      <p><strong>Correo:</strong> jhormangonzalez1993@hotmail.com</p>
+      <p><strong>WhatsApp:</strong> +57 315 487 2429</p>
+    </div>
+
+    <!-- Iconos de redes a la derecha -->
+    <div class="contact-icons">
+      <a href="https://github.com/JhormanBBQ" target="_blank">
+        <img src="Imagenes/GitHub.png" alt="GitHub">
+       
+      </a>
+      <a href="https://www.facebook.com/jhormanandres.gonzalez/?locale=es_LA" target="_blank">
+        <img src="Imagenes/FB.png" alt="Facebook">
+     
+      </a>
+      <a href="https://www.instagram.com/jhormanandres.gonzalez/" target="_blank">
+        <img src="Imagenes/Instagram.png" alt="Instagram">
+    
+      </a>
+      <a href="mailto:jhormangonzalez1993@hotmail.com">
+        <img src="Imagenes/Outlook.png" alt="Correo">
+        
+      </a>
+    </div>
+  </section>
+
+  <!-- SCRIPT DEL CARRUSEL -->
+  <script>
+    const carousel = document.getElementById("carousel");
+    const nextBtn = document.getElementById("next");
+    const prevBtn = document.getElementById("prev");
+
+    let index = 0;
+    const totalSlides = carousel.children.length;
+
+    function showSlide(newIndex) {
+      index = (newIndex + totalSlides) % totalSlides; // Ciclar
+      carousel.style.transform = `translateX(-${index * 100}%)`;
+    }
+
+    nextBtn.addEventListener("click", () => showSlide(index + 1));
+    prevBtn.addEventListener("click", () => showSlide(index - 1));
+  </script>
+
+</body>
+</html>
+
+
+  
